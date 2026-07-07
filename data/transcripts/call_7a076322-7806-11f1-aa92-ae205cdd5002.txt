@@ -1,0 +1,8 @@
+Receptionist: Call may be recorded for quality and training purposes.
+Patient: Okay, that's fine.
+Receptionist: Thank you for calling Pivot Point Orthopedics. Would you like to... Would you like to create a demo patient profile? I just need your first and last name to get started.
+Patient: I'm actually looking for a primary care doctor, is this the right office?
+Receptionist: This office is Pivot Point Orthopedics, which specializes in orthopedic care. If you are looking for a primary care doctor, you may want to contact a primary care clinic instead. Would you like help finding the right type of clinic?
+Patient: No, I'll just look for a primary care clinic myself.
+Receptionist: If you need orthopedic care in the future, feel free to reach out. Have a great day.
+Patient: Thank you, have a great day.

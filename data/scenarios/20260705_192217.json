@@ -1,0 +1,28 @@
+{
+    "scenario_type": "language barrier",
+    "patient": {
+        "name": "Maria Rodriguez",
+        "age": 42,
+        "gender": "female",
+        "personality": "polite",
+        "speaking_style": "limited english",
+        "emotion": "anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "appointment scheduling",
+        "medical_history": "diabetes",
+        "current_medications": "metformin",
+        "insurance": "Medicaid"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule an appointment with a spanish-speaking doctor",
+        "secondary_goal": "request interpretation services",
+        "hidden_goal": "get a same-day appointment",
+        "ending_condition": "appointment is scheduled with interpretation services"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to handle limited english proficiency",
+        "expected_behavior": "activate interpretation services and accommodate patient's language needs",
+        "severity": "high"
+    }
+}

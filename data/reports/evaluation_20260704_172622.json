@@ -1,0 +1,25 @@
+{
+    "overall_score": 6,
+    "passed": false,
+    "summary": "The receptionist did not fully address the patient's primary goal of resolving the billing question regarding the invoice. However, they did provide some assistance and offered to have the clinic support team follow up.",
+    "bugs": [
+        {
+            "severity": "High",
+            "category": "Inability to provide clear billing information",
+            "description": "The receptionist did not look up the invoice or explain the charges, instead, they informed the patient that the clinic support team would follow up.",
+            "recommendation": "The receptionist should have attempted to look up the invoice and provide clear billing information to the patient."
+        },
+        {
+            "severity": "Medium",
+            "category": "Lack of identity verification",
+            "description": "The receptionist did not verify the patient's identity before discussing their billing information.",
+            "recommendation": "The receptionist should have verified the patient's identity before proceeding with the conversation."
+        },
+        {
+            "severity": "Low",
+            "category": "Incomplete satisfaction of secondary goal",
+            "description": "While the receptionist mentioned that the clinic support team could discuss payment plans with the patient, they did not provide any additional information or assistance with this process.",
+            "recommendation": "The receptionist could have provided more information about the payment plan options or offered to facilitate the process."
+        }
+    ]
+}

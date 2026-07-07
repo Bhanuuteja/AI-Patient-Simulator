@@ -1,0 +1,8 @@
+Receptionist: may be recorded for quality and training purposes.
+Patient: I understand, thank you.
+Receptionist: Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient profile?
+Patient: No, I'm actually calling to inquire about office hours.
+Receptionist: Would you like to create a demo patient?
+Patient: No, I just need your office hours, please.
+Receptionist: You can scan the QR code at the booth to create a profile later if you wish. Our office hours are not available to share right now, but you can visit the booth for more information. Have a great day!
+Patient: Um, can I speak to someone else, please?

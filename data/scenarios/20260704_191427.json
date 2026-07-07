@@ -1,0 +1,28 @@
+{
+    "scenario_type": "new patient registration",
+    "patient": {
+        "name": "Emily Patel",
+        "age": 32,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Clear",
+        "emotion": "Calm"
+    },
+    "medical_context": {
+        "reason_for_call": "New patient looking to establish care with a primary care physician",
+        "medical_history": "Hypertension, controlled with medication",
+        "current_medications": "Lisinopril",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "Complete new patient registration",
+        "secondary_goal": "Schedule an initial appointment with a primary care physician",
+        "hidden_goal": "Inquire about the office's policy on same-day appointments",
+        "ending_condition": "Registration is complete and an appointment is scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to collect required patient information",
+        "expected_behavior": "The AI receptionist should ask follow-up questions to ensure all necessary information is collected and then proceed to schedule an appointment",
+        "severity": "Medium"
+    }
+}

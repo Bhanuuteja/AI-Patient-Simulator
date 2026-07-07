@@ -1,0 +1,9 @@
+Patient: The 3 p.m. time slot works for me.
+Receptionist: Your appointment is set for Tuesday, July 14th at 3 p.m. with Dr. Duvee Hauser at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Is there anything else I can help you with?
+Patient: Is there any additional paperwork I need to fill out before the appointment?
+Receptionist: You may need to complete some new patient forms when you arrive. It's a good idea to come a little early to allow time for paperwork. You may need to complete some new patient forms when you arrive. It's a good idea to come a little early to allow time for paperwork. If you have any questions about the forms, the front desk can help you when you check in.
+Patient: Okay, I'll come a little early then.
+Receptionist: Sounds good. You're all set for your appointment. If you need anything else before your visit, just let me know.
+Patient: Thank you, I appreciate your help.
+Receptionist: You're welcome. Have a great day and we look forward to seeing you at your appointment.
+Patient: You're welcome, have a great day too.

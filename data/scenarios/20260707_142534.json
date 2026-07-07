@@ -1,0 +1,28 @@
+{
+    "scenario_type": "hard of hearing caller",
+    "patient": {
+        "name": "Evelyn Walker",
+        "age": 82,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Soft-spoken",
+        "emotion": "Frustrated"
+    },
+    "medical_context": {
+        "reason_for_call": "Scheduling a follow-up appointment",
+        "medical_history": "Hypertension and arthritis",
+        "current_medications": "Lisinopril and ibuprofen",
+        "insurance": "Medicare"
+    },
+    "conversation_plan": {
+        "primary_goal": "Schedule a follow-up appointment with Dr. Smith",
+        "secondary_goal": "Request a morning appointment",
+        "hidden_goal": "Get the receptionist to speak louder and slower",
+        "ending_condition": "Appointment is scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to adapt communication style for hard of hearing patients",
+        "expected_behavior": "Receptionist speaks louder and slower when requested",
+        "severity": "High"
+    }
+}

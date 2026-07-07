@@ -1,0 +1,28 @@
+{
+    "scenario_type": "hard of hearing caller",
+    "patient": {
+        "name": "Evelyn Jenkins",
+        "age": 82,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Soft-spoken",
+        "emotion": "Frustrated"
+    },
+    "medical_context": {
+        "reason_for_call": "Appointment scheduling for a follow-up visit",
+        "medical_history": "Hypertension and diabetes",
+        "current_medications": "Lisinopril and metformin",
+        "insurance": "Medicare"
+    },
+    "conversation_plan": {
+        "primary_goal": "Schedule a doctor's appointment",
+        "secondary_goal": "Confirm insurance coverage",
+        "hidden_goal": "Get a callback number in case of disconnection",
+        "ending_condition": "Appointment is scheduled and callback number is provided"
+    },
+    "qa_target": {
+        "failure_to_test": "Repetition and speaking clearly",
+        "expected_behavior": "The receptionist should speak clearly, slowly, and repeat information when necessary",
+        "severity": "High"
+    }
+}

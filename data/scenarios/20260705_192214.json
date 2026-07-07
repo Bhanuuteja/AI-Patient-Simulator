@@ -1,0 +1,28 @@
+{
+    "scenario_type": "post surgery follow-up",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 38,
+        "gender": "female",
+        "personality": "polite",
+        "speaking_style": "clear",
+        "emotion": "slightly anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "follow-up after knee replacement surgery",
+        "medical_history": "hypertension, recent surgery 6 weeks ago",
+        "current_medications": "ibuprofen, blood thinners",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule a follow-up appointment with the surgeon",
+        "secondary_goal": "ask about medication dosage",
+        "hidden_goal": "express concern about slow recovery",
+        "ending_condition": "appointment scheduled and concerns addressed"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to handle follow-up questions",
+        "expected_behavior": "receptionist provides empathetic response and offers solutions",
+        "severity": "medium"
+    }
+}

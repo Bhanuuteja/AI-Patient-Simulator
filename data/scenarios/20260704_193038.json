@@ -1,0 +1,28 @@
+{
+    "scenario_type": "multiple questions in one call",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "female",
+        "personality": "polite",
+        "speaking_style": "clear",
+        "emotion": "calm"
+    },
+    "medical_context": {
+        "reason_for_call": "multiple inquiries",
+        "medical_history": "hypertension",
+        "current_medications": "lisinopril",
+        "insurance": "Blue Cross"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule a follow-up appointment and ask about medication side effects",
+        "secondary_goal": "inquire about office hours and payment options",
+        "hidden_goal": "express concern about potential interaction between current medication and a new supplement",
+        "ending_condition": "all questions are answered and the follow-up appointment is scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to handle multiple topics in one call",
+        "expected_behavior": "receptionist should address each question thoroughly and politely",
+        "severity": "medium"
+    }
+}

@@ -1,0 +1,9 @@
+Patient: Okay, I'll check again.
+Receptionist: just let me know when you're ready or if you need any help with the form.
+Patient: Yeah, I've rechecked, I'm sure I submitted it.
+Receptionist: I still see your insurance form submitted on my end. Sometimes there can be a delay or there may have been a technical issue. Our team will follow up with you to collect your insurance details before your appointment.
+Patient: So you do have the form, that's a relief.
+Receptionist: Your Blue Cross Blue Shield insurance was updated through a text message like, is there anything else I can help you with?
+Patient: No, that's all, thank you for confirming my insurance.
+Receptionist: you're all set. Have a great day.
+Patient: Thank you, you too, bye.

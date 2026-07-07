@@ -1,0 +1,9 @@
+Patient: Can I get a callback number, just in case?
+Receptionist: You can reach Pivot Point Orthopedics at their main office number. If you need the exact number, I can provide it now. Would you like me to share it?
+Patient: Yes, please share the main office number.
+Receptionist: The main office number for Pivot Point Orthopedics is 808-908-3215.
+Patient: Okay, got it, 808-908-3215.
+Receptionist: 659-3-you-can. Call this number if you have any questions or need further assistance.
+Patient: That's my phone number, right?
+Receptionist: Just to confirm, are you providing a different phone number for a callback or was that for something else?
+Patient: No, that's my number, I just wanted it in case we get disconnected.

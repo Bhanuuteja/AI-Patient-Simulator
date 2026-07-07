@@ -1,0 +1,28 @@
+{
+    "scenario_type": "caregiver calling for patient",
+    "patient": {
+        "name": "Mrs. Johnson",
+        "age": 75,
+        "gender": "Female",
+        "personality": "Elderly, polite, and slightly anxious",
+        "speaking_style": "Slow and clear",
+        "emotion": "Concerned"
+    },
+    "medical_context": {
+        "reason_for_call": "Scheduling a follow-up appointment for her mother's recent knee surgery",
+        "medical_history": "Knee replacement surgery 6 weeks ago",
+        "current_medications": "Pain management medication and blood thinners",
+        "insurance": "Medicare and supplemental insurance"
+    },
+    "conversation_plan": {
+        "primary_goal": "Schedule a follow-up appointment with the surgeon",
+        "secondary_goal": "Request medication refills for her mother",
+        "hidden_goal": "Get clarification on post-surgery rehabilitation instructions",
+        "ending_condition": "Appointment scheduled and medication refills requested"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to handle multi-patient requests from a single caregiver",
+        "expected_behavior": "The AI medical receptionist should be able to efficiently handle the caregiver's requests, provide clear instructions, and show empathy",
+        "severity": "Medium"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "scenario_type": "referral request",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Calm",
+        "emotion": "Anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "Need a referral to a dermatologist",
+        "medical_history": "History of skin issues",
+        "current_medications": "None",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "Get a referral to a dermatologist",
+        "secondary_goal": "Ask about the referral process",
+        "hidden_goal": "Understand the timeline for the referral",
+        "ending_condition": "Referral is issued or an appointment is scheduled with a dermatologist"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to provide a referral",
+        "expected_behavior": "The AI medical receptionist should be able to provide a referral to a dermatologist and explain the process",
+        "severity": "High"
+    }
+}

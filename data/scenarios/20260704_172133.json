@@ -1,0 +1,28 @@
+{
+    "scenario_type": "caregiver calling for patient",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 75,
+        "gender": "Female",
+        "personality": "Elderly",
+        "speaking_style": "Quiet",
+        "emotion": "Calm"
+    },
+    "medical_context": {
+        "reason_for_call": "Scheduling a follow-up appointment for Emily after her recent hospital stay",
+        "medical_history": "History of hypertension and diabetes",
+        "current_medications": "Metformin and Lisinopril",
+        "insurance": "Medicare"
+    },
+    "conversation_plan": {
+        "primary_goal": "Schedule a follow-up appointment for Emily",
+        "secondary_goal": "Request a doctor's note for Emily's insurance company",
+        "hidden_goal": "Inquire about home care services",
+        "ending_condition": "Appointment is scheduled and doctor's note request is confirmed"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to handle multiple patient requests",
+        "expected_behavior": "Receptionist should politely acknowledge and address each of the caregiver's requests",
+        "severity": "Medium"
+    }
+}

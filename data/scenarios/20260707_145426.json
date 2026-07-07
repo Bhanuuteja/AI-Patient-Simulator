@@ -1,0 +1,28 @@
+{
+    "scenario_type": "lab results",
+    "patient": {
+        "name": "Evelyn Patel",
+        "age": 62,
+        "gender": "female",
+        "personality": "anxious",
+        "speaking_style": "talkative",
+        "emotion": "concerned"
+    },
+    "medical_context": {
+        "reason_for_call": "to inquire about recent blood test results",
+        "medical_history": "history of high cholesterol",
+        "current_medications": "Lipitor",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "to obtain the results of her recent blood test",
+        "secondary_goal": "to ask about any necessary follow-up appointments",
+        "hidden_goal": "to express concern about potential high cholesterol implications",
+        "ending_condition": "when the lab results are provided and explained"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to retrieve lab results",
+        "expected_behavior": "receptionist clearly communicates the lab results and addresses patient concerns",
+        "severity": "high"
+    }
+}

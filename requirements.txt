@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+groq
+langchain-core
+langchain-groq
+numpy
+scipy
+soundfile
+kokoro-onnx

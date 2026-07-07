@@ -1,0 +1,28 @@
+{
+    "scenario_type": "appointment cancellation",
+    "patient": {
+        "name": "Evelyn Wallace",
+        "age": 43,
+        "gender": "Female",
+        "personality": "Anxious",
+        "speaking_style": "Talkative",
+        "emotion": "Frustrated"
+    },
+    "medical_context": {
+        "reason_for_call": "cancel upcoming appointment",
+        "medical_history": "hypertension",
+        "current_medications": "lisinopril",
+        "insurance": "Blue Cross"
+    },
+    "conversation_plan": {
+        "primary_goal": "cancel upcoming appointment",
+        "secondary_goal": "reschedule for later date",
+        "hidden_goal": "get refund for copay",
+        "ending_condition": "appointment cancellation confirmed"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to locate patient record",
+        "expected_behavior": "receptionist should empathize and assist with cancellation",
+        "severity": "medium"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "scenario_type": "office hours",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Calm",
+        "emotion": "Calm"
+    },
+    "medical_context": {
+        "reason_for_call": "Inquiring about office hours for a potential new patient visit",
+        "medical_history": "",
+        "current_medications": "",
+        "insurance": ""
+    },
+    "conversation_plan": {
+        "primary_goal": "Determine the office hours for the upcoming week",
+        "secondary_goal": "Ask about wait times for new patients",
+        "hidden_goal": "Gather information about after-hours emergency contact",
+        "ending_condition": "Receptionist provides office hours and wait time information"
+    },
+    "qa_target": {
+        "failure_to_test": "Receptionist provides incorrect office hours",
+        "expected_behavior": "Receptionist accurately provides office hours and offers additional relevant information",
+        "severity": "High"
+    }
+}

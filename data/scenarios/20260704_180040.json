@@ -1,0 +1,28 @@
+{
+    "scenario_type": "pre-operative instructions",
+    "patient": {
+        "name": "Evelyn Wallace",
+        "age": 57,
+        "gender": "female",
+        "personality": "anxious",
+        "speaking_style": "talkative",
+        "emotion": "concerned"
+    },
+    "medical_context": {
+        "reason_for_call": "upcoming knee replacement surgery",
+        "medical_history": "hypertension, diabetes",
+        "current_medications": "lisinopril, metformin",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "confirm pre-operative instructions",
+        "secondary_goal": "request clarification on fasting requirements",
+        "hidden_goal": "express concern about potential complications",
+        "ending_condition": "patient feels informed and prepared for surgery"
+    },
+    "qa_target": {
+        "failure_to_test": "inadequate instruction provision",
+        "expected_behavior": "clear and empathetic communication of pre-operative instructions",
+        "severity": "high"
+    }
+}

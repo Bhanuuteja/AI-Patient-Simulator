@@ -1,0 +1,7 @@
+Patient: I'm actually 62, not born in 2000, I need to speak with a doctor.
+Receptionist: I understand you'd like to speak with a doctor. I can help you schedule an appointment or connect you to our patient support team. Which would you prefer?
+Patient: I'd like to speak with a doctor, please.
+Receptionist: I can connect you to our patient support team. However, I'm a pretty good AI and can do many of the things an operator can. Do you want to give me a try?
+Patient: No, I'd rather speak with a doctor, please.
+Receptionist: to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+Patient: Hello?... I think we got disconnected.

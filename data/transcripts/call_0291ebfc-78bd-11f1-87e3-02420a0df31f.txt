@@ -1,0 +1,7 @@
+Patient: I'd like to schedule a follow-up appointment, please.
+Receptionist: I can help with that. To schedule a follow-up appointment for your mother, I'll need to create a demo patient profile first. Would you like to provide your mother's first and last name so we can get started?
+Patient: Her name is Mrs. Johnson, please.
+Receptionist: Thank you. Could you please provide her first name as well?
+Patient: Her first name is Margaret.
+Receptionist: Margaret Jobson's patient profile has been created with a date of birth of July 4, 2000, for demo purposes. How may I help you today?
+Patient: That's not her birthdate, it's 1948.

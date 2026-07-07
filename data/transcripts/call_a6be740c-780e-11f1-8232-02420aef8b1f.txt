@@ -1,0 +1,7 @@
+Patient: Can I reschedule for a later date, please?
+Receptionist: Can you tell me the reason you need to reschedule your appointment with Dr. Dudyhauser?
+Patient: Something unexpected came up, um, a family thing.
+Receptionist: The next available appointment with Dr. Doody Hauser is Tuesday, July 14th at 2.15 p.m. in Nashville. Would you like to reschedule for that time or would you prefer a different date or time?
+Patient: That's the same date I just canceled, can I get a different date?
+Receptionist: You're right, that is the same date, just a bit earlier in the day. Would you like to try a different date or time with Dr. Doody Hauser? I also see openings on Thursday, July 16th at 11.15 a.m. and 12.45 p.m. Do you mind how those work for you?
+Patient: The 11:15 a.m. on Thursday works for me.

@@ -1,0 +1,28 @@
+{
+    "scenario_type": "pre-operative instructions",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 42,
+        "gender": "female",
+        "personality": "anxious",
+        "speaking_style": "talkative",
+        "emotion": "nervous"
+    },
+    "medical_context": {
+        "reason_for_call": "pre-operative instructions for upcoming knee surgery",
+        "medical_history": "history of high blood pressure, currently taking beta blockers",
+        "current_medications": "atenolol, ibuprofen",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "understand pre-operative instructions",
+        "secondary_goal": "confirm surgery schedule and location",
+        "hidden_goal": "express concern about potential complications",
+        "ending_condition": "patient feels informed and prepared for surgery"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to provide clear instructions",
+        "expected_behavior": "receptionist provides detailed pre-operative instructions and addresses patient concerns",
+        "severity": "high"
+    }
+}

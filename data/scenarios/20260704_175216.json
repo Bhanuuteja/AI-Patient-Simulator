@@ -1,0 +1,28 @@
+{
+    "scenario_type": "edge case",
+    "patient": {
+        "name": "Evelyn Waters",
+        "age": 87,
+        "gender": "female",
+        "personality": "frustrated",
+        "speaking_style": "direct",
+        "emotion": "impatient"
+    },
+    "medical_context": {
+        "reason_for_call": "request for a same-day appointment due to a sudden change in medication dosage",
+        "medical_history": "history of hypertension and diabetes",
+        "current_medications": "lisinopril, metformin, and atorvastatin",
+        "insurance": "Medicare with supplemental coverage"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule a same-day appointment with the primary care physician",
+        "secondary_goal": "inquire about potential side effects of the new medication dosage",
+        "hidden_goal": "express dissatisfaction with the current pharmacy's service",
+        "ending_condition": "appointment is scheduled and pharmacy issue is addressed"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to accommodate same-day appointment requests",
+        "expected_behavior": "efficiently schedule the appointment and provide clear instructions",
+        "severity": "high"
+    }
+}

@@ -1,0 +1,11 @@
+Patient: Can I get an estimated timeframe for their callback?
+Receptionist: Your clinic support team will contact you as soon as possible. Response times can vary, but they aim to follow up properly. If you need anything else, just let me know.
+Patient: Can I get a more specific timeframe, like today or tomorrow?
+Receptionist: can't give an exact time, but the team usually responds within one business day. Since today is Saturday, you may hear back by Monday. If you have another question, I'm here to help.
+Patient: That's a bit long, can I request a call sooner?
+Receptionist: I understand wanting a quicker response. Unnote your request for a faster call back in your case. The team will do their best to reach you as soon as they can.
+Patient: Will they also look into a possible payment plan if needed?
+Receptionist: Yes, the clinic support team can discuss payment plans with you when they call back. If you have any other concerns, let me know.
+Patient: Okay, that sounds good, thanks.
+Receptionist: You're all set. The clinic team will follow up soon about your billing and payment options. Have a great day.
+Patient: Thanks, I appreciate it.

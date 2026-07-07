@@ -1,0 +1,28 @@
+{
+    "scenario_type": "edge case",
+    "patient": {
+        "name": "Evelyn Wong",
+        "age": 87,
+        "gender": "female",
+        "personality": "confused",
+        "speaking_style": "quiet",
+        "emotion": "anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "request for appointment on a holiday",
+        "medical_history": "hypertension",
+        "current_medications": "lisinopril",
+        "insurance": "Medicare"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule an urgent appointment on a holiday",
+        "secondary_goal": "get clarification on office hours",
+        "hidden_goal": "get a callback from a doctor",
+        "ending_condition": "callback arranged or appointment scheduling fails due to holiday hours"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to handle holiday hours",
+        "expected_behavior": "receptionist offers alternative dates or a callback",
+        "severity": "medium"
+    }
+}

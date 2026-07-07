@@ -1,0 +1,9 @@
+Patient: How long will it take for them to review and get back to me?
+Receptionist: The clinic support team will review your request and get back to you as soon as possible. Response times can vary, but they aim to follow up promptly. If you need anything urgent, let me know.
+Patient: That's kinda vague, can you give me a more specific timeframe?
+Receptionist: Most requests are reviewed within a few business days, but timing can depend on provider availability and insurance response. If you do not hear back within three business days, you can call the clinic for an update.
+Patient: So I should hear back within three business days, hopefully?
+Receptionist: Yes, you should expect to hear back within three business days in most cases. If you do not, feel free to reach out to the clinic for an update.
+Patient: That sounds good, what if it's denied, then what?
+Receptionist: If your prior authorization is denied, the clinic support team will contact you to discuss next steps. They may appeal the decision to guest alternatives or help you explore other options for your medication.
+Patient: What if the appeal is denied too, then what are my options?

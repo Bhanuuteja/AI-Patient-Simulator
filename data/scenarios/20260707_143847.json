@@ -1,0 +1,28 @@
+{
+    "scenario_type": "appointment scheduling",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Clear",
+        "emotion": "Calm"
+    },
+    "medical_context": {
+        "reason_for_call": "Scheduling a follow-up appointment for a check-up after a recent flu shot",
+        "medical_history": "History of asthma, but no current issues",
+        "current_medications": "Ventolin inhaler as needed",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "Schedule an appointment with Dr. Smith within the next 2 weeks",
+        "secondary_goal": "Ask about availability of morning appointments",
+        "hidden_goal": "Inquire about the possibility of a telehealth visit",
+        "ending_condition": "Appointment is scheduled and patient receives a confirmation number"
+    },
+    "qa_target": {
+        "failure_to_test": "Receptionist fails to offer alternative dates when the initial requested date is unavailable",
+        "expected_behavior": "The AI receptionist should politely inform the patient about unavailable dates and offer alternatives,\n      while also addressing the patient's secondary and hidden goals in a clear and concise manner",
+        "severity": "Medium"
+    }
+}

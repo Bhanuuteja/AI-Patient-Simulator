@@ -1,0 +1,7 @@
+Patient: No, that's all, thank you.
+Receptionist: I've added a note for the clinic support team about your blood test results. They'll reach out to you soon. Is there anything else you need help with?
+Patient: No, that's all, thanks.
+Receptionist: Are you still there?
+Patient: Yes, I'm still here, waiting to hear about my test results.
+Receptionist: I am going to end the call now. Goodbye.
+Patient: Wait, don't hang up, I'm still waiting for my results.

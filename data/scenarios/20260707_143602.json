@@ -1,0 +1,28 @@
+{
+    "scenario_type": "physical therapy question",
+    "patient": {
+        "name": "Evelyn Patel",
+        "age": 62,
+        "gender": "female",
+        "personality": "anxious",
+        "speaking_style": "polite",
+        "emotion": "concerned"
+    },
+    "medical_context": {
+        "reason_for_call": "inquiry about physical therapy sessions for knee replacement recovery",
+        "medical_history": "recent knee replacement surgery",
+        "current_medications": "pain management medication",
+        "insurance": "Medicare"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule physical therapy sessions",
+        "secondary_goal": "inquire about physical therapist's experience with knee replacement patients",
+        "hidden_goal": "express concern about mobility after surgery",
+        "ending_condition": "physical therapy sessions are scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to address patient's concerns about physical therapy",
+        "expected_behavior": " Empathize with patient's concerns and provide clear instructions on physical therapy process",
+        "severity": "medium"
+    }
+}

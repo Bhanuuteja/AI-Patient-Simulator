@@ -1,0 +1,28 @@
+{
+    "scenario_type": "billing question",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "female",
+        "personality": "polite",
+        "speaking_style": "clear",
+        "emotion": "slightly frustrated"
+    },
+    "medical_context": {
+        "reason_for_call": "question about an outstanding balance on a recent invoice",
+        "medical_history": "",
+        "current_medications": "",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "resolve billing question regarding the invoice",
+        "secondary_goal": "request a payment plan if necessary",
+        "hidden_goal": "express concern over potential impact on credit score",
+        "ending_condition": "receives a satisfactory answer or a callback is arranged"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to provide clear billing information",
+        "expected_behavior": "receptionist should be able to look up the invoice, explain the charges, and offer assistance with payment options",
+        "severity": "high"
+    }
+}

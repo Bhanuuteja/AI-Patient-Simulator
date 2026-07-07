@@ -1,0 +1,28 @@
+{
+    "scenario_type": "pre-operative instructions",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 37,
+        "gender": "female",
+        "personality": "anxious",
+        "speaking_style": "talkative",
+        "emotion": "nervous"
+    },
+    "medical_context": {
+        "reason_for_call": "upcoming knee surgery",
+        "medical_history": "high blood pressure, controlled with medication",
+        "current_medications": "lisinopril, ibuprofen",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "confirm pre-operative instructions",
+        "secondary_goal": "ask about post-operative pain management",
+        "hidden_goal": "express anxiety about the surgery",
+        "ending_condition": "receives clear instructions and reassurance"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to address patient anxiety",
+        "expected_behavior": "empathetic listening and clear instruction provision",
+        "severity": "medium"
+    }
+}

@@ -1,0 +1,5 @@
+Architecture Overview
+
+This system is a realtime voice-loop harness for testing a medical receptionist agent over telephony. Telnyx streams inbound call audio to the FastAPI websocket endpoint, where audio is buffered and chunked into short WAV segments for turn-level processing. Each chunk flows through STT (Groq Whisper), then conversation generation (Groq LLM roleplaying the patient), then TTS (Kokoro ONNX). The generated patient audio is encoded back to Telnyx-compatible payloads and sent to the active media stream.
+
+The design prioritizes artifact quality and auditability for assessment review. Each call now uses isolated in-memory state (buffer, conversation manager, recorder) to prevent cross-call contamination. Full-call artifacts are written under data/calls per call session, transcripts are saved per call ID, and evaluation output is versioned with timestamps to preserve evidence over at least 10 calls. This keeps debugging and bug reporting traceable from scenario to transcript to recording to evaluation report.

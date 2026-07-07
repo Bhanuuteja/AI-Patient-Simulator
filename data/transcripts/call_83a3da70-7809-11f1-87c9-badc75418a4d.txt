@@ -1,0 +1,8 @@
+Receptionist: Call may be recorded for quality and training purposes.
+Patient: Okay, that's fine.
+Receptionist: Thank you for calling Pivot Point Orthopedics. Would you like to create a... Great, may I have your first and last name to create your demo patient profile?
+Patient: Emily Wilson.
+Receptionist: Perfect. Can you please tell me your first and last name?
+Patient: You already have my name, it's Emily Wilson.
+Receptionist: Are you still there?
+Patient: Yeah, I'm here, what's going on?

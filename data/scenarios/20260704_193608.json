@@ -1,0 +1,28 @@
+{
+    "scenario_type": "edge case",
+    "patient": {
+        "name": "Evelyn Wallace",
+        "age": 82,
+        "gender": "female",
+        "personality": "confused",
+        "speaking_style": "slow and hesitant",
+        "emotion": "anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "requesting an emergency appointment for a non-emergency issue due to a misunderstanding of their condition",
+        "medical_history": "history of dementia, which is contributing to the confusion",
+        "current_medications": "",
+        "insurance": "Medicare"
+    },
+    "conversation_plan": {
+        "primary_goal": "to schedule an urgent appointment",
+        "secondary_goal": "to express frustration at not being able to see the doctor immediately",
+        "hidden_goal": "to receive reassurance about their condition",
+        "ending_condition": "when the receptionist successfully escalates the call to a nurse or doctor for further assessment and advice"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to recognize and address the patient's confusion and anxiety",
+        "expected_behavior": "empathy, clear explanation of the appointment scheduling process, and appropriate escalation",
+        "severity": "high"
+    }
+}

@@ -1,0 +1,6 @@
+Receptionist: recorded for quality and training purposes.
+Patient: Okay, that's fine.
+Receptionist: Thank you for calling Pivot Point Orthopedics. Would you like to... Would you like to create a demo patient profile? I just need your first and last name to get started.
+Patient: I'm Emily Wilson, but I think I called the wrong office, I need to refill a prescription.
+Receptionist: No problem, Emily. If you still want to create a demo patient profile here, I can help with that. If you need to refill a prescription with a different office, you may want to contact them directly. Would you like to continue here or end the call?
+Patient: I think I'll end the call and contact my actual doctor's office.

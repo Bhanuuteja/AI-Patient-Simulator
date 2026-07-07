@@ -1,0 +1,28 @@
+{
+    "scenario_type": "appointment scheduling",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Clear",
+        "emotion": "Calm"
+    },
+    "medical_context": {
+        "reason_for_call": "Follow-up for knee pain",
+        "medical_history": "Torn ACL 5 years ago",
+        "current_medications": "Ibuprofen",
+        "insurance": "Blue Cross"
+    },
+    "conversation_plan": {
+        "primary_goal": "Schedule an appointment with Dr. Smith",
+        "secondary_goal": "Ask about available times on Wednesday",
+        "hidden_goal": "Inquire about copay",
+        "ending_condition": "Appointment is scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "Receptionist fails to offer alternative appointment times",
+        "expected_behavior": "Receptionist provides available times and schedules appointment",
+        "severity": "Medium"
+    }
+}

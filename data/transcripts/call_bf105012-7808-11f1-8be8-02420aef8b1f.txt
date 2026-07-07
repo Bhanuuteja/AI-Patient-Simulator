@@ -1,0 +1,7 @@
+Patient: I don't recall scheduling an appointment, could you tell me when it's for?
+Receptionist: I understand. Since the system shows an office visit already booked, I can connect you with a team member to review your appointments and clear up any confusion. Would you like me to transfer you now?
+Patient: Yes, please transfer me.
+Receptionist: I'll help you schedule an appointment with a specialist. One moment while I check available options.
+Patient: That sounds good, thank you.
+Receptionist: connecting you to a representative. Please wait. Hello, you've reached the Pretty Good AI test line. Goodbye.
+Patient: Hello?... I think we got disconnected.

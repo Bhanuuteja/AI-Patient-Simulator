@@ -1,0 +1,12 @@
+Receptionist: This call may be recorded for quality and training purposes.
+Patient: Okay, thank you.
+Receptionist: Thank you for calling Pivot Point Orthopedics. Would you like to create a... Great. May I have your first and last name to create your demo patient profile?
+Patient: Maria Rodriguez.
+Receptionist: Your demo patient profile is set up and your date of birth is July 4, 2000 for this demo. How may I help you today?
+Patient: I need a doctor, um, for diabetes, please.
+Receptionist: David Point Orthopedics specializes in joint, muscle, and bone care, but we do not treat diabetes. You may want to contact a primary care clinic or an endocrinologist for diabetes management. Would you like help with orthopedic concerns or information about our clinic?
+Patient: I need a doctor for diabetes, can you help me find one?
+Receptionist: it's not something we offer. Pivot Point Orthopedics only treats orthopedic conditions like joint, muscle, and bone issues. For diabetes, please reach out to a primary care provider or endocrinologist. If you have any orthopedic needs, I can help with that.
+Patient: I need a doctor for diabetes, can you give me another number?
+Receptionist: I'm sorry, but I can't provide phone numbers for other clinics or doctors. If you need help with orthopedic care, I'm here for you. For diabetes, please contact your primary care provider.
+Patient: Can you just give me a number for a doctor that speaks Spanish?

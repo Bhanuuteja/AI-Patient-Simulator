@@ -1,0 +1,11 @@
+Patient: That sounds good, is my insurance in network with the specialists?
+Receptionist: I can help you update or check your insurance details with our clinic. Would you like to update your insurance information now? Or do you have questions about your current coverage?
+Patient: I have Blue Cross Blue Shield, is that in network?
+Receptionist: David Point Orthopedics accepts most insurance plans, including Blue Cross Blue Shield. If you want to confirm coverage with a specific specialist, our clinic support team can help with that when they follow up about your referral.
+Patient: That's great, can I get a referral to them now?
+Receptionist: I've already submitted your referral request for a knee pain specialist. The clinic support team will review your case and contact you soon with next steps. Is there anything else you need help with?
+Patient: What's the typical wait time to hear back from the clinic support team?
+Receptionist: You can usually expect to hear back from the clinic support team within one to two business days. If you need help sooner, let me know.
+Patient: Okay, that sounds good, thanks.
+Receptionist: You're all set. If you need anything else, just call us. Have a great day.
+Patient: Thanks, have a great day.

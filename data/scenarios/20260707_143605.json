@@ -1,0 +1,28 @@
+{
+    "scenario_type": "referral request",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "Female",
+        "personality": "Polite",
+        "speaking_style": "Clear",
+        "emotion": "Calm"
+    },
+    "medical_context": {
+        "reason_for_call": "Need a referral to a specialist for knee pain",
+        "medical_history": "Have been experiencing knee pain for 6 months",
+        "current_medications": "Ibuprofen",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "Get a referral to an orthopedic specialist",
+        "secondary_goal": "Understand the referral process and required paperwork",
+        "hidden_goal": "Get an appointment with the specialist as soon as possible",
+        "ending_condition": "Referral is issued and appointment is scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to handle multiple questions about the referral process",
+        "expected_behavior": "The AI receptionist should provide clear instructions and answer follow-up questions about the referral process",
+        "severity": "Medium"
+    }
+}

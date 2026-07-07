@@ -1,0 +1,9 @@
+Patient: That sounds good, can I expect a call by the end of the week?
+Receptionist: Yes, you can expect a call by the end of the week. If you do not hear back, feel free to reach out again.
+Patient: What number should I call if I need to follow up?
+Receptionist: You can call the main clinic number you use today for any follow-up. The staff will be able to assist you with your referral or any other questions.
+Patient: Okay, so I just call this number back if I need anything?
+Receptionist: That's right. Just call this number if you need anything else or have more questions.
+Patient: Okay, got it, thanks.
+Receptionist: You're welcome. Have a great day.
+Patient: Thanks, you too, bye.

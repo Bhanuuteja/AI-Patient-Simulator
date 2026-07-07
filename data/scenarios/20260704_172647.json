@@ -1,0 +1,28 @@
+{
+    "scenario_type": "language barrier",
+    "patient": {
+        "name": "Maria Rodriguez",
+        "age": 35,
+        "gender": "female",
+        "personality": "polite",
+        "speaking_style": "slow and tentative",
+        "emotion": "anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "scheduling an appointment for her mother",
+        "medical_history": "her mother has diabetes",
+        "current_medications": "insulin",
+        "insurance": "Medicaid"
+    },
+    "conversation_plan": {
+        "primary_goal": "schedule an appointment",
+        "secondary_goal": "request a Spanish-speaking doctor",
+        "hidden_goal": "get clarification on insurance coverage",
+        "ending_condition": "appointment scheduled and insurance questions answered"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to handle language barrier",
+        "expected_behavior": "receptionist offers to switch to Spanish or provides interpreter services",
+        "severity": "high"
+    }
+}

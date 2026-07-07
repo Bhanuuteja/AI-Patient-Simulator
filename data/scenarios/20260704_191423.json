@@ -1,0 +1,28 @@
+{
+    "scenario_type": "prior authorization",
+    "patient": {
+        "name": "Evelyn Wallace",
+        "age": 57,
+        "gender": "Female",
+        "personality": "Anxious",
+        "speaking_style": "Talkative",
+        "emotion": "Frustrated"
+    },
+    "medical_context": {
+        "reason_for_call": "Prior authorization for medication",
+        "medical_history": "History of hypertension and diabetes",
+        "current_medications": "Lisinopril, Metformin",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "Obtain prior authorization for new medication",
+        "secondary_goal": "Understand the required documentation for prior authorization",
+        "hidden_goal": "Express frustration about the lengthy prior authorization process",
+        "ending_condition": "Receptionist provides a clear answer about the prior authorization status"
+    },
+    "qa_target": {
+        "failure_to_test": "Misunderstanding patient's insurance provider",
+        "expected_behavior": "Receptionist should accurately identify the patient's insurance provider and provide correct guidance",
+        "severity": "High"
+    }
+}

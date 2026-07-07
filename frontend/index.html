@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Patient Assessment</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= Sidebar ================= -->
+
+        <aside class="sidebar">
+
+            <h1>AI Patient</h1>
+
+            <p>Assessment Dashboard</p>
+
+            <nav>
+
+                <button class="nav-btn active">
+                    Dashboard
+                </button>
+
+                <button class="nav-btn">
+                    Calls
+                </button>
+
+                <button class="nav-btn">
+                    Reports
+                </button>
+
+                <button class="nav-btn">
+                    Settings
+                </button>
+
+            </nav>
+
+        </aside>
+
+        <!-- ================= Main ================= -->
+
+        <main class="content">
+
+            <!-- Header -->
+
+            <header>
+
+                <div>
+
+                    <h2>AI Patient Assessment</h2>
+
+                    <span id="connectionStatus">
+                        Connected
+                    </span>
+
+                </div>
+
+            </header>
+
+            <!-- ================= Top Cards ================= -->
+
+            <section class="cards">
+
+                <!-- Scenario -->
+
+                <div class="card">
+
+                    <h3>Scenario</h3>
+
+                    <div class="value" id="scenarioType">
+                        Waiting...
+                    </div>
+
+                    <hr>
+
+                    <p>Name</p>
+
+                    <div id="patientName">-</div>
+
+                    <p>Age</p>
+
+                    <div id="patientAge">-</div>
+
+                    <p>Gender</p>
+
+                    <div id="patientGender">-</div>
+
+                </div>
+
+                <!-- Goal -->
+
+                <div class="card">
+
+                    <h3>Goal</h3>
+
+                    <div id="goal">
+                        -
+                    </div>
+
+                    <hr>
+
+                    <p>QA Target</p>
+
+                    <div id="qaTarget">
+                        -
+                    </div>
+
+                </div>
+
+                <!-- Controls -->
+
+                <div class="card">
+
+                    <h3>Controls</h3>
+
+                    <button id="generateScenario">
+
+                        Generate Scenario
+
+                    </button>
+
+                    <button id="startCall">
+
+                        Start Call
+
+                    </button>
+
+                    <button id="refresh">
+
+                        Refresh
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- ================= Transcript ================= -->
+
+            <section class="transcript">
+
+                <div class="section-header">
+
+                    <h2>
+
+                        Live Transcript
+
+                    </h2>
+
+                </div>
+
+                <div id="transcriptBox">
+
+                </div>
+
+            </section>
+
+            <!-- ================= Bottom ================= -->
+
+            <section class="bottom">
+
+                <!-- Evaluation -->
+
+                <div class="card">
+
+                    <h3>
+
+                        Evaluation
+
+                    </h3>
+
+                    <p>
+
+                        Score
+
+                    </p>
+
+                    <h1 id="score">
+
+                        --
+
+                    </h1>
+
+                    <hr>
+
+                    <p>
+
+                        Memory
+
+                    </p>
+
+                    <div id="memoryStatus">
+
+                        --
+
+                    </div>
+
+                    <p>
+
+                        Empathy
+
+                    </p>
+
+                    <div id="empathyStatus">
+
+                        --
+
+                    </div>
+
+                    <p>
+
+                        Escalation
+
+                    </p>
+
+                    <div id="escalationStatus">
+
+                        --
+
+                    </div>
+
+                </div>
+
+                <!-- Recent Calls -->
+
+                <div class="card calls">
+
+                    <h3>
+
+                        Recent Calls
+
+                    </h3>
+
+                    <div id="callsList">
+
+                        No Calls Yet
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

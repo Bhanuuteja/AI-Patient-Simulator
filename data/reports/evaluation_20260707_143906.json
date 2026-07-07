@@ -1,0 +1,31 @@
+{
+    "overall_score": 4,
+    "passed": false,
+    "summary": "The receptionist failed to handle the new patient registration process, did not verify the patient's identity, and did not satisfy the primary and secondary goals of the call.",
+    "bugs": [
+        {
+            "severity": "Critical",
+            "category": "New Patient Registration",
+            "description": "The receptionist did not guide the patient through the registration process.",
+            "recommendation": "The receptionist should have asked for the patient's personal and medical information to complete the registration process."
+        },
+        {
+            "severity": "High",
+            "category": "Identity Verification",
+            "description": "The patient's identity was not verified during the call.",
+            "recommendation": "The receptionist should have asked for the patient's name, date of birth, and other identifying information to verify their identity."
+        },
+        {
+            "severity": "Medium",
+            "category": "Goal Satisfaction",
+            "description": "The receptionist did not satisfy the patient's primary goal of registering as a new patient or the secondary goal of scheduling an initial consultation.",
+            "recommendation": "The receptionist should have guided the patient through the registration process and scheduled an initial consultation."
+        },
+        {
+            "severity": "Low",
+            "category": "Empathy",
+            "description": "The receptionist did not show empathy towards the patient during the call.",
+            "recommendation": "The receptionist should have shown empathy and understanding towards the patient's needs and concerns."
+        }
+    ]
+}

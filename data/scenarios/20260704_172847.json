@@ -1,0 +1,28 @@
+{
+    "scenario_type": "referral request",
+    "patient": {
+        "name": "Emily Wilson",
+        "age": 32,
+        "gender": "female",
+        "personality": "polite",
+        "speaking_style": "clear",
+        "emotion": "calm"
+    },
+    "medical_context": {
+        "reason_for_call": "requesting a referral to a specialist for knee pain",
+        "medical_history": "has been experiencing chronic knee pain for the past 6 months",
+        "current_medications": "ibuprofen for pain management",
+        "insurance": "Blue Cross Blue Shield"
+    },
+    "conversation_plan": {
+        "primary_goal": "obtain a referral to an orthopedic specialist",
+        "secondary_goal": "schedule an appointment with the specialist",
+        "hidden_goal": "inquire about possible physical therapy options",
+        "ending_condition": "referral is issued and appointment is scheduled"
+    },
+    "qa_target": {
+        "failure_to_test": "inability to provide a referral to a specialist in-network",
+        "expected_behavior": "receptionist provides a list of in-network specialists and assists with scheduling",
+        "severity": "high"
+    }
+}

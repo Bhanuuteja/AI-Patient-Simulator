@@ -1,0 +1,11 @@
+Patient: Will I need to fill out any forms for that?
+Receptionist: You may need to complete a release form to authorize sending your records to another doctor. The clinic team will provide instructions if any forms are needed.
+Patient: Will the release form be mailed to me or do I pick it up?
+Receptionist: The clinic team will let you know how to get the release form. They can usually mail it to you, or you may be able to pick it up at the clinic. They'll confirm the best option when they contact you.
+Patient: Okay, so I'll wait to hear from them about the form.
+Receptionist: That's right, the clinic team will reach out soon with next steps about the release form and your records. If you have any other questions, I'm here to help.
+Patient: How long will it take for the clinic team to reach out to me?
+Receptionist: The clinic team usually contacts patients within a few business days. If you don't hear from them soon, you can always call back for an update.
+Patient: That sounds good, thank you.
+Receptionist: You're welcome. Have a great day.
+Patient: Thank you, you too.

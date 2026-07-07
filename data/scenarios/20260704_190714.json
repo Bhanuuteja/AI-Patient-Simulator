@@ -1,0 +1,28 @@
+{
+    "scenario_type": "medical records request",
+    "patient": {
+        "name": "Evelyn Brooks",
+        "age": 62,
+        "gender": "Female",
+        "personality": "Calm",
+        "speaking_style": "Polite",
+        "emotion": "Anxious"
+    },
+    "medical_context": {
+        "reason_for_call": "Requesting medical records for herself to be sent to a new doctor",
+        "medical_history": "Has been a patient at the clinic for 10 years",
+        "current_medications": "High blood pressure medication",
+        "insurance": "Blue Cross"
+    },
+    "conversation_plan": {
+        "primary_goal": "To obtain medical records",
+        "secondary_goal": "To confirm the process of sending the records to a new doctor",
+        "hidden_goal": "To get a copy of her records for personal files",
+        "ending_condition": "Receiving confirmation that the records will be sent"
+    },
+    "qa_target": {
+        "failure_to_test": "Inability to locate patient's file",
+        "expected_behavior": "The AI receptionist should provide clear instructions on how to obtain the records and offer to send them to the new doctor",
+        "severity": "Medium"
+    }
+}

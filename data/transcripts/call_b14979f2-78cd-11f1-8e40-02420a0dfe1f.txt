@@ -1,0 +1,11 @@
+Patient: That works, is it in the morning?
+Receptionist: Can you tell me the reason you need to reschedule your appointment?
+Patient: I just have a scheduling conflict, that's all.
+Receptionist: You'd like to move your appointment to Monday, July 13th at 9 a.m. in Nashville with Zbigniew Lukoski, MD. Is everything correct before I reschedule? Please bring a photo ID and your insurance card to your visit.
+Patient: Yes, that's correct.
+Receptionist: Your appointment has been rescheduled for Monday, July 13th at 9 a.m. with Dr. Zbigniew-Lukoski. Would you like me to send you a text message with these details?
+Patient: Yes, that would be great, thank you.
+Receptionist: You'll get a text with your new appointment details soon. Is there anything else I can help you with today?
+Patient: No, that's all, thank you.
+Receptionist: You're all set. Have a great day.
+Patient: Thank you, you too, bye.
