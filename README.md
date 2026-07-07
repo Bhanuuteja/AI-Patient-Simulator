@@ -41,17 +41,4 @@ Output Artifacts
 - Evaluations are saved to data/reports/evaluation_<timestamp>.json and data/reports/latest.json
 - Markdown reports are saved to data/reports/report_<timestamp>.md
 
-Challenge Notes
 
-- Calls are restricted in code to the assessment number +18054398008.
-- Use one consistent originating phone number for all assessment calls.
-- Collect at least 10 complete calls before submission.
-
-Recommended Submission Folder Contents
-
-- Source code
-- .env.example (no secrets)
-- README
-- ARCHITECTURE.md
-- BUG_REPORT.md
-- At least 10 call folders under data/calls with audio and transcripts
